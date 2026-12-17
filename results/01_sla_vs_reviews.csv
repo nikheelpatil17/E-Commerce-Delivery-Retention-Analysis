@@ -1,0 +1,6 @@
+delivery_sla_bucket,total_orders,pct_of_orders,avg_review_score,one_star_rate_pct,five_star_rate_pct
+1. Early (>2 Days Early),85632,88.77,4.3,6.55,62.67
+2. On-Time (0 to 2 Days Early),4304,4.46,4.11,8.06,54.0
+3. Slight Delay (1-3 Days Late),1870,1.94,3.29,25.11,33.15
+4. Moderate Delay (4-7 Days Late),1802,1.87,2.1,58.58,14.13
+5. Severe Delay (>7 Days Late),2862,2.97,1.7,69.87,7.01

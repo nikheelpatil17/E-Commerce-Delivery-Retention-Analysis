@@ -1,0 +1,4 @@
+# Ignore large raw Kaggle CSVs (link dataset source in README.md instead)
+*.csv
+# But keep exported SQL analytical results
+!results/*.csv
